@@ -12,10 +12,10 @@ Learning the core data science libraries step by step, as part of my AI Engineer
 ## Progress
 
 - [x] NumPy - Array basics
-- [ ] NumPy - Indexing and slicing
-- [ ] Pandas - Series and DataFrame
-- [ ] Matplotlib - Basic plots
-- [ ] Seaborn - Statistical plots
+- [x] NumPy - Indexing and slicing
+- [x] Pandas - Series and DataFrame
+- [x] Matplotlib - Basic plots
+- [x] Seaborn - Statistical plots
 
 ## Goal
 
